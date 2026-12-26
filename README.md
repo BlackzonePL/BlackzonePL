@@ -46,6 +46,8 @@ I experiment with both cloud-based AI assistants and local models, including cus
 
 ## 🔬 How I work
 
+Working with a limited budget has taught me to make every AI token count, and that focus on efficiency has led me to build custom systems, tools and applications that reduce my development costs and make my workflows more sustainable.
+
 - **Build:** Design systems, develop prototypes and connect frontend, backend and infrastructure.
 - **Test:** Validate functionality with automated tests, real-device testing and reproducible experiments.
 - **Investigate:** Diagnose performance regressions, integration failures and unexpected model behavior.
