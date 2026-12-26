@@ -1,5 +1,7 @@
 # Hi, I'm Karol Decyk 👋
 
+**In January 2026, I had never written a single line of code — and I didn't even know how to read one.**
+
 **Independent AI-assisted builder · Game development · Creative technology · Developer tools · AI infrastructure**
 
 I'm building **KOSMOS** — my ecosystem of games, applications, creative tools and technical experiments. I explore how far an independent builder can go with AI-assisted development, from the first prototype to working software, tested backends and custom production tools.
