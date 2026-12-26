@@ -42,7 +42,7 @@ I experiment with both cloud-based AI assistants and local models, including cus
 | **IHK Watch** | A working monitoring app for IHK exam appointment availability. A self-hosted Python and Playwright service checks the public appointment page periodically, records observations and supports web push alerts for potential availability changes through a mobile-friendly PWA dashboard. |
 | **[karoldecyk.com](https://karoldecyk.com)** | My personal platform for photography, video, art, games and web projects. |
 | **[Thai Real Property](https://thairealproperty.com)** | A multilingual real-estate platform for Thailand, with a dedicated partner backend and app for property developers. Partners can submit properties through their own accounts, document daily construction progress on-site and update their public listings live in just a few clicks. Built with Next.js and Firebase. |
-| **[Droopply](https://droopply.com)** | An AI-assisted photo selection and gallery workflow SaaS project for photographers, designed around Google Drive integration, optimized previews and private client galleries. |
+| **[Droopply](https://droopply.com)** | A photo selection and gallery workflow application for photographers, built around Google Drive integration, optimized previews and private client galleries. Technical development is complete; public Google Drive integration is awaiting Google's approval. |
 
 ## 🔬 How I work
 
