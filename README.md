@@ -25,7 +25,7 @@ I'm building **KOSMOS** — my ecosystem of games, applications, creative tools 
 | **KOSMOS DevBridge** | A custom MCP integration for controlled access to authorized GitHub repositories from AI assistants. |
 | **KOSMOS Motion Bridge** | A custom interface connecting AI assistants with motion-design workflows. |
 | **AnimeLab** | Experiments with local AI image and video generation, GPU optimization, model compatibility and reproducible testing. |
-| **KOSMOS Server** | Self-managed infrastructure supporting development, CI/CD, application services and AI integrations. |
+| **KOSMOS Server** | Self-managed Linux infrastructure for development, application services and AI integrations, including a self-hosted CI pipeline for KOS-MOS Frontier that runs automated tests, type checking, linting and builds independently of hosted CI capacity. |
 
 I experiment with both cloud-based AI assistants and local models, including custom integrations for ChatGPT and Grok, to understand their strengths, limitations and practical value in real development workflows.
 
@@ -37,6 +37,7 @@ I experiment with both cloud-based AI assistants and local models, including cus
 | **KOS-MOS Line Art Lab** | An experimental tool for turning geometric artwork into step-by-step drawing instructions. |
 | **DaVinci Resolve add-on** | A custom tool developed to animate picture frames in video compositions. |
 | **Sticker App** | A smaller application project focused on stickers. |
+| **IHK Watch** | A working monitoring app for IHK exam appointment availability. A self-hosted Python and Playwright service checks the public appointment page periodically, records observations and supports web push alerts for potential availability changes through a mobile-friendly PWA dashboard. |
 | **[karoldecyk.com](https://karoldecyk.com)** | My personal platform for photography, video, art, games and web projects. |
 | **[Thai Real Property](https://thairealproperty.com)** | A multilingual real-estate platform for Thailand, with a dedicated partner backend and app for property developers. Partners can submit properties through their own accounts, document daily construction progress on-site and update their public listings live in just a few clicks. Built with Next.js and Firebase. |
 | **[Droopply](https://droopply.com)** | An AI-assisted photo selection and gallery workflow SaaS project for photographers, designed around Google Drive integration, optimized previews and private client galleries. |
