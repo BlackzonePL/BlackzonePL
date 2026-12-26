@@ -6,7 +6,7 @@
 
 I'm building **KOSMOS** — my ecosystem of games, applications, creative tools and technical experiments. I explore how far an independent builder can go with AI-assisted development, from the first prototype to working software, tested backends and custom production tools.
 
-[Personal website](https://karoldecyk.com) · [X / Development updates](https://x.com/karoldecyk)
+[Developer portfolio](https://karoldecyk.com/en/developer) · [Personal website](https://karoldecyk.com) · [X / Development updates](https://x.com/karoldecyk)
 
 ## 🎮 Games
 
@@ -64,6 +64,6 @@ I value AI tools that work reliably in real projects, especially when they can h
 
 ---
 
-Most of my development repositories are currently private. This profile highlights selected projects and experiments; public documentation and demonstrations will grow alongside them.
+Most of my development repositories are private. My public developer portfolio documents 21 projects, technical case studies, development status and demonstrations in English, German and Polish.
 
-**[Explore my work → karoldecyk.com](https://karoldecyk.com)**
+**[Explore the developer portfolio →](https://karoldecyk.com/en/developer)** · [DE](https://karoldecyk.com/de/developer) · [PL](https://karoldecyk.com/pl/developer)
