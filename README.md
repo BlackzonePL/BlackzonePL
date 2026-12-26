@@ -10,9 +10,9 @@ I'm building **KOSMOS** — my ecosystem of games, applications, creative tools 
 
 | Project | What I'm building |
 | --- | --- |
-| **KOS-MOS Soccer** | A digital take on paper soccer, featuring a procedural arena, online multiplayer, an authoritative Rust game server and progression systems. Currently in closed preview development. |
-| **MetaMORFS** | A game project with custom Unity editor tools for combining character body and head assets, as well as dedicated combat simulation and balancing tools. |
-| **KOS-MOS Frontier** | A single-player galactic economy and logistics simulation, designed around deterministic procedural generation, trading, fleet management and economic progression. |
+| **[KOS-MOS Soccer](https://karoldecyk.com/en/games/kos-mos-soccer)** | A futuristic take on paper soccer, featuring procedural arenas, online multiplayer, an authoritative Rust game server and progression systems. A public Android beta is already available to [download](https://karoldecyk.com/en/games/kos-mos-soccer); the latest development version is approaching its Google Play release. |
+| **[MetaMORFS](https://karoldecyk.com/en/games/metamorfs)** | A barcode-based creature game that turns real-world barcodes into reproducible modular creatures called Morfis. Built with Unity, custom character assembly editors, and dedicated combat simulation and balancing tools. An Android prototype is available. |
+| **[KOS-MOS Frontier](https://karoldecyk.com/en/games/kosmos-frontier)** | A single-player galactic economy and logistics simulation, designed around deterministic procedural generation, trading, fleet management and economic progression. The private web alpha is live, and interested players can [apply for access](https://karoldecyk.com/en/games/kosmos-alpha). |
 | **DrugSim** | An early-stage urban economy and management game prototype built around a modular Godot architecture. |
 | **Morfi Runner** | A web game with an online leaderboard. |
 
@@ -38,7 +38,8 @@ I experiment with both cloud-based AI assistants and local models, including cus
 | **DaVinci Resolve add-on** | A custom tool developed to animate picture frames in video compositions. |
 | **Sticker App** | A smaller application project focused on stickers. |
 | **[karoldecyk.com](https://karoldecyk.com)** | My personal platform for photography, video, art, games and web projects. |
-| **Thai Real Property** | A multilingual real-estate web project built with Next.js. |
+| **[Thai Real Property](https://thairealproperty.com)** | A multilingual real-estate web platform for Thailand, built with Next.js. |
+| **[Droopply](https://droopply.com)** | An AI-assisted photo selection and gallery workflow SaaS project for photographers, designed around Google Drive integration, optimized previews and private client galleries. |
 
 ## 🔬 How I work
 
